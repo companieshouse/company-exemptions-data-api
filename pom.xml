@@ -14,7 +14,7 @@
 	<description>Handles CRUD operations for company exemptions</description>
 	<properties>
 		<maven-build-helper-plugin.version>3.6.1</maven-build-helper-plugin.version>
-		<spring.boot.version>4.1.2</spring.boot.version>
+		<spring.boot.version>4.2.1</spring.boot.version>
 
 		<!-- tests -->
 		<maven-failsafe-plugin.version>3.5.3</maven-failsafe-plugin.version>
@@ -29,7 +29,7 @@
 		<sonar.projectKey>uk.gov.companieshouse:company-exemptions-data-api</sonar.projectKey>
 		<sonar.projectName>company-exemptions-data-api</sonar.projectName>
 
-		<ch-bom.version>0.1.34</ch-bom.version>
+		<ch-bom.version>0.1.46</ch-bom.version>
 	</properties>
 	<dependencyManagement>
 		<dependencies>
